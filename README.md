@@ -117,5 +117,6 @@ DATA_FILE=1797_IR_7_DE12.npz python3 device/replay_to_iot.py
 A full step-by-step build guide covering all eight stages, including the pitfalls hit along the way, is available on request.
 
 ## Author
+David Alade · [LinkedIn](https://www.www.linkedin.com/in/david-alade-36887b182) · AWS Certified Solutions Architect – Associate
 
 Mechanical engineer (BTech Mechanical Engineering, MSc Industrial & Production Engineering, MBA) and AWS Certified Solutions Architect – Associate. Experience spans construction project management and MEP design, automotive manufacturing (production line operations), maintenance of an electric power generation plant (internship), and ecommerce.
