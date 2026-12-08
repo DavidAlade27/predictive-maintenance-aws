@@ -112,7 +112,9 @@ DATA_FILE=1797_Normal.npz REPEATS=6 python3 device/replay_to_iot.py
 
 # Inner race fault, 10 readings (triggers detection, AI explanation, and one alert)
 DATA_FILE=1797_IR_7_DE12.npz python3 device/replay_to_iot.py
-``` The dataset comes from [srigas/CWRU_Bearing_NumPy](https://github.com/srigas/CWRU_Bearing_NumPy), a NumPy conversion of the Case Western Reserve University bearing dataset.
+```
+
+The dataset comes from [srigas/CWRU_Bearing_NumPy](https://github.com/srigas/CWRU_Bearing_NumPy), a NumPy conversion of the Case Western Reserve University bearing dataset.
 
 A full step-by-step build guide covering all eight stages, including the pitfalls hit along the way, is available on request.
 
